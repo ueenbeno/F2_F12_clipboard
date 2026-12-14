@@ -1,4 +1,4 @@
-; Code written in AUTOHOTKEY 2.0.6 programing language
+; Code written in AUTOHOTKEY 2.0.6 programming language
 
 Sleep 1200
 Lokalizacia := A_InitialWorkingDir
